@@ -1,0 +1,9 @@
+# Exclude PDF documents from git tracking
+*.pdf
+
+# Exclude generated raw data and log directories
+raw_data/
+queries/*.sql
+logs/
+fdr_package/
+tpch-kit/
